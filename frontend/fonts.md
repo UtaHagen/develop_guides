@@ -113,4 +113,4 @@ Best Practice: Custom Fonts in Next.js + Tailwind CSS v4
   - Use CSS variables (var(--font-name)) everywhere
   - Include fallback fonts
 
-  Result: Fonts work perfectly, classes override defaults, and everything is maintainable! 🎨✨
+  Result: Fonts work perfectly, classes override defaults, and everything is maintainable! ✨
